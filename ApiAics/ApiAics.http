@@ -1,0 +1,6 @@
+@ApiAics_HostAddress = http://localhost:5219
+
+GET {{ApiAics_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
